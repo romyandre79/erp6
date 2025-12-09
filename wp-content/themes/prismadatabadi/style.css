@@ -1,0 +1,15 @@
+/*
+Theme Name: Prisma Databadi
+Theme URI: https://prismagrup.com
+Author: Antigravity
+Author URI: https://google.com
+Description: A modern landing page theme for Prisma Databadi
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: prismadatabadi
+*/
+
+body {
+    font-family: 'Inter', sans-serif;
+}
